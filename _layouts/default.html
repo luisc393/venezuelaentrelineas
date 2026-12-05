@@ -17,6 +17,8 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   {% if page.traduccion %}<link rel="alternate" hreflang="{{ page.lang | default: site.lang }}" href="{{ page.url | absolute_url }}">
   <link rel="alternate" hreflang="{% if page.lang == 'en' %}es{% else %}en{% endif %}" href="{{ page.traduccion | absolute_url }}">{% endif %}
+  <!-- Estadísticas de visitas (GoatCounter: sin cookies, sin datos personales) -->
+  <script data-goatcounter="https://venezuelaentrelineas.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 {%- assign url = page.url -%}
 <body>
