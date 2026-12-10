@@ -1,6 +1,6 @@
 # Venezuela Entrelíneas
 
-Sitio de [venezuelaentrelineas.com](https://venezuelaentrelineas.com): noticias buenas de Venezuela y el archivo de *Leer Entrelíneas*.
+Sitio de [venezuelaentrelineas.com](https://venezuelaentrelineas.com): sitio de la Fundación Venezuela Entrelíneas: rescate y resguardo de archivos históricos (Mi Film, Vértice, *Leer Entrelíneas*) y material educativo.
 
 Está hecho con Jekyll y se publica gratis con GitHub Pages. Cada cambio en la rama `main` queda publicado en uno o dos minutos.
 
@@ -31,7 +31,7 @@ El número aparece solo en la sección correspondiente, con su página propia.
 
 ## Páginas
 
-- `index.html`: portada con las últimas noticias.
+- `index.html`: portada (archivo, lecturas del archivo y la fundación).
 - `leer-entrelineas.md` y `vertice.md`: secciones de la hemeroteca, con la historia de cada publicación.
 - `nuestra-historia.md`, `participa.md`: páginas fijas.
 - `assets/css/style.css`: estilos.

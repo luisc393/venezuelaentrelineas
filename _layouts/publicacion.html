@@ -28,7 +28,7 @@ layout: default
 </section>
 
 <section class="wrap" id="numeros">
-  <div class="rule-head"><h2>Todos los números</h2><span>{{ numeros.size }} {% if numeros.size == 1 %}número digitalizado{% else %}números digitalizados{% endif %} · se irán sumando más</span></div>
+  <div class="rule-head"><h2>Todos los números</h2><span>{{ numeros.size }} {% if numeros.size == 1 %}número digitalizado{% else %}números digitalizados{% endif %}{% if page.completa %} · la colección completa{% else %} · se irán sumando más{% endif %}</span></div>
   <div class="issues">
     {% for n in numeros %}
     <a class="issue" href="{{ n.url | relative_url }}">
@@ -38,11 +38,11 @@ layout: default
       <span class="issue-title">{{ n.titular }}</span>
     </a>
     {% endfor %}
-    <div class="issue issue-pendiente">
+    {% unless page.completa %}<div class="issue issue-pendiente">
       <span class="issue-cover issue-cover-vacia"><span>Próximamente</span></span>
       <span class="issue-num">Más números</span>
       <span class="issue-date">En digitalización</span>
-    </div>
+    </div>{% endunless %}
   </div>
 </section>
 
