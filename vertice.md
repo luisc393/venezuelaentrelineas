@@ -4,8 +4,9 @@ title: Vértice
 permalink: /vertice/
 coleccion: vertice
 periodo: 1962–1968
+completa: true
 subtitulo: Revista universitaria de ideas, artes y letras
-intro: La revista que un grupo de estudiantes venezolanos sacó adelante entre mayo de 1962 y junio de 1968, y que recorrió los pasillos de las principales universidades del país. Aquí publicamos, número por número, la colección digitalizada.
+intro: La revista que un grupo de estudiantes venezolanos sacó adelante entre mayo de 1962 y junio de 1968, y que recorrió los pasillos de las principales universidades del país. Aquí está la colección completa, número por número.
 description: Archivo digital de Vértice, revista universitaria de ideas, artes y letras publicada en Caracas entre 1962 y 1968.
 datos:
   - valor: "1962–1968"
@@ -55,6 +56,6 @@ En 1963, **Roberto Genty** asumió la diagramación. La redacción, encabezada p
 
 ## La colección, de vuelta
 
-Hoy, más de sesenta años después, publicamos aquí la colección digitalizada de *Vértice*, número por número, para que nuevas generaciones de universitarios puedan leer lo que pensaban y soñaban quienes estudiaban en los años sesenta.
+Hoy, más de sesenta años después, publicamos aquí la colección completa de *Vértice*, sus 48 números, para que nuevas generaciones de universitarios puedan leer lo que pensaban y soñaban quienes estudiaban en los años sesenta.
 
 <p class="fuente">Fuente principal: Francisco Febres-Cordero Carrillo, <em>Historia de los comienzos del Opus Dei en Venezuela (1948-1968)</em>, tesis doctoral, Roma, 2026, apartado «Vértice», que se apoya en el expediente de la revista y en los recuerdos de Rafael Tomás Caldera (2025).</p>

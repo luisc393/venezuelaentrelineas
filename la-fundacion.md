@@ -3,8 +3,8 @@ layout: page
 title: La Fundación
 permalink: /la-fundacion/
 kicker: Quiénes somos
-intro: "Venezuela Entrelíneas es un proyecto de la Fundación Venezuela Entrelíneas: buenas noticias, buen material educativo y muchas manos trabajando por un mismo país."
-description: La Fundación Venezuela Entrelíneas, su historia desde Leer Entrelíneas (1996), su misión y cómo sumarte como voluntario o aliado.
+intro: "Venezuela Entrelíneas es un proyecto de la Fundación Venezuela Entrelíneas: buen material educativo, rescate de archivos históricos y muchas manos trabajando por un mismo país."
+description: La Fundación Venezuela Entrelíneas, su historia desde Leer Entrelíneas (1996), su misión (material educativo y rescate de archivos históricos) y cómo sumarte.
 ---
 
 ## Un sueño que empezó en papel
@@ -17,17 +17,17 @@ Para darle forma a todo ese trabajo, en 2003 se registró la **Fundación Entre 
 
 ## Una nueva etapa
 
-Hoy ese mismo espíritu vuelve como un medio digital. La **Fundación Venezuela Entrelíneas** recoge la herencia de aquellos años y la pone al servicio de una nueva generación de lectores, dentro y fuera del país.
+Hoy ese mismo espíritu sigue en digital. La **Fundación Venezuela Entrelíneas** recoge la herencia de aquellos años y sigue haciendo lo de siempre, buen material educativo, con una tarea más: ayudar a rescatar y resguardar archivos históricos de Venezuela. Revistas, periódicos y documentos que, si nadie los cuida, se pierden para siempre.
 
 ## Nuestra misión
 
-**Contar las buenas noticias de Venezuela.** Historias reales de personas, escuelas, comunidades y organizaciones que están haciendo las cosas bien. No para negar las dificultades, sino para mostrar que, en medio de ellas, también se construye.
+**Rescatar y resguardar la memoria escrita.** Digitalizar con cuidado revistas, periódicos y documentos históricos venezolanos, los nuestros y los que otros nos confían, para que no se pierdan.
+
+**Abrirla a todos.** Publicar ese archivo gratis, número por número y artículo por artículo, para que estudiantes, investigadores y cualquier lector puedan consultarlo. Ya están en línea [Leer Entrelíneas](/leer-entrelineas/) y la revista universitaria [Vértice](/vertice/) (1962–1968).
 
 **Educar en valores.** Seguir ofreciendo gratis buen material de lectura sobre familia, trabajo, crecimiento personal y ciudadanía, como se hizo durante años en papel.
 
-**Cuidar la memoria.** Abrir para todos el archivo de [Leer Entrelíneas](/leer-entrelineas/) y de la revista universitaria [Vértice](/vertice/) (1962–1968), número por número, para que no se pierda lo que tantas personas escribieron.
-
-**Poner a participar a muchos.** Un medio de buenas noticias no se hace desde una sola oficina. Se hace con lectores que cuentan lo que ven, colaboradores que escriben y aliados que ayudan a que llegue más lejos.
+**Poner a participar a muchos.** Rescatar un archivo no se hace desde una sola oficina. Se hace con personas que guardan revistas y documentos, voluntarios que transcriben y revisan, y aliados que ayudan a que llegue más lejos.
 
 ## Lo que creemos
 
@@ -37,11 +37,13 @@ Creemos que si cada venezolano aporta su grano de arena, aunque sea muy chiquito
 
 ## Cómo sumarte
 
-**Como voluntario.** Puedes ayudarnos a encontrar y contar buenas noticias de tu zona, a transcribir y revisar los números antiguos del archivo, o a compartir los contenidos en tu comunidad. Así como antes se repartía Leer Entrelíneas de mano en mano, hoy cada artículo compartido llega a alguien que lo necesitaba.
+**Como voluntario.** Puedes ayudarnos a transcribir y revisar los números antiguos del archivo, a digitalizar colecciones o a compartir los contenidos en tu comunidad. Así como antes se repartía Leer Entrelíneas de mano en mano, hoy cada artículo compartido llega a alguien que lo necesitaba.
 
-**Como colaborador.** Si te gusta escribir sobre familia, educación, emprendimiento, ciudadanía o fe, queremos leerte. En [Participa](/participa/) te contamos cómo enviarnos una historia o una propuesta.
+**Si guardas un archivo.** Si tú o tu familia conservan revistas, periódicos, fotos o documentos de valor histórico, escríbenos. Podemos ver juntos cómo digitalizarlos y resguardarlos.
 
-**Como aliado.** Escuelas, universidades, empresas, medios y organizaciones sociales pueden sumarse para difundir contenidos, proponer historias o desarrollar proyectos educativos juntos.
+**Como colaborador.** Si te gusta escribir sobre familia, educación, emprendimiento, ciudadanía o fe, queremos leerte. En [Participa](/participa/) te contamos cómo enviarnos un texto o una propuesta.
+
+**Como aliado.** Escuelas, universidades, empresas, medios y organizaciones sociales pueden sumarse para difundir contenidos, rescatar archivos o desarrollar proyectos educativos juntos.
 
 **Con donaciones, más adelante.** Queremos que en el futuro quien lo desee pueda apoyar a la fundación con un aporte. Todavía no recibimos donaciones: cuando estén habilitadas lo anunciaremos aquí, con toda la información y la transparencia que se merecen.
 

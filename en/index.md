@@ -1,14 +1,14 @@
 ---
 layout: page
 lang: en
-title: Good news from Venezuela, and the archives that tell its story
+title: Rescuing Venezuela’s written memory
 permalink: /en/
 kicker: About us
-intro: "Venezuela Entrelíneas is a digital outlet for good news from Venezuela and an open archive of two publications that shaped readers for decades: the free newspaper Leer Entrelíneas and the university magazine Vértice."
-description: "About Venezuela Entrelíneas: good news from Venezuela and an open digital archive of Leer Entrelíneas (since 1996) and Vértice (1962–1968). Content is in Spanish."
+intro: "The Fundación Venezuela Entrelíneas rescues and preserves Venezuela’s historical magazines and newspapers, opens them to everyone for free, and keeps producing educational material, as it has since 1996."
+description: "About Venezuela Entrelíneas: a foundation that rescues and preserves Venezuela’s historical archives, with an open digital archive of Leer Entrelíneas (since 1996) and Vértice (1962–1968). Content is in Spanish."
 ---
 
-Venezuela Entrelíneas means, roughly, *“Venezuela between the lines”*. Our motto, carried over from the foundation that started it all, is *“Grandes líneas para una Venezuela mejor”*: great lines for a better Venezuela. The site has two goals. The first is to tell the stories of people, schools, communities and organizations doing good things for the country. The second is to rescue, digitize and open to everyone a printed heritage that would otherwise be lost.
+Venezuela Entrelíneas means, roughly, *“Venezuela between the lines”*. Our motto, carried over from the foundation that started it all, is *“Grandes líneas para una Venezuela mejor”*: great lines for a better Venezuela. The foundation has two goals. The first is to rescue, digitize and open to everyone a printed heritage that would otherwise be lost. The second is to keep producing free educational material, as it has done since 1996.
 
 **Please note:** the site is written in Spanish. This page explains what you will find here; the articles and magazines themselves are published in their original language. To give English readers a taste of the archive, we have translated [a selection of articles](/en/articles/) from both publications, and we will keep adding more.
 
@@ -16,7 +16,7 @@ Venezuela Entrelíneas means, roughly, *“Venezuela between the lines”*. Our 
 
 The project grew out of **Organización Gráficas Capriles**, a family printing company founded in Caracas in 1992. From the start it believed that a business could succeed and, at the same time, help build a better society. So it began printing free educational material with the same quality of content, design and paper as any commercial job.
 
-In 1996 Luis Felipe Capriles Lizarraga and María Denisse Fanianos de Capriles launched **Leer Entrelíneas**, a free monthly newspaper. In 2003 the work was formalized as the **Fundación Entre Líneas**, which also organized the gathering *“Constructores de la Nueva Venezuela Participativa”* (more than 600 attendees and over 40 Venezuelan NGOs) and a rosary campaign that handed out more than 200,000 copies between 2002 and 2004. Today Venezuela Entrelíneas returns as a digital outlet, with its doors open to anyone who wants to tell a story that inspires.
+In 1996 Luis Felipe Capriles Lizarraga and María Denisse Fanianos de Capriles launched **Leer Entrelíneas**, a free monthly newspaper. In 2003 the work was formalized as the **Fundación Entre Líneas**, which also organized the gathering *“Constructores de la Nueva Venezuela Participativa”* (more than 600 attendees and over 40 Venezuelan NGOs) and a rosary campaign that handed out more than 200,000 copies between 2002 and 2004. Today the foundation carries on online: it still produces educational material, and it now helps rescue and preserve Venezuela’s historical archives.
 
 ## The archive
 
@@ -44,4 +44,4 @@ So far the archive holds **{{ site.articulos | size }} articles**. For researche
 
 ## Get involved
 
-Do you know someone doing something good for Venezuela? Do you keep printed copies of *Leer Entrelíneas* or *Vértice*, or remember how one reached your hands? We would love to hear from you, in English or Spanish. See how to [take part](/participa/) or write to us at [contacto@venezuelaentrelineas.com](mailto:contacto@venezuelaentrelineas.com).
+Do you or your family keep old Venezuelan magazines, newspapers or documents? Do you keep printed copies of *Leer Entrelíneas* or *Vértice*, or remember how one reached your hands? We would love to hear from you, in English or Spanish. See how to [take part](/participa/) or write to us at [contacto@venezuelaentrelineas.com](mailto:contacto@venezuelaentrelineas.com).

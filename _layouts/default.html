@@ -24,7 +24,8 @@
 <body>
   <div class="flagbar" aria-hidden="true"><span></span><span></span><span></span></div>
   {%- assign archivo_pg = site.pages | where: "url", "/archivo/" | first -%}
-  {%- if archivo_pg -%}{%- assign archivo_url = '/archivo/' -%}{%- else -%}{%- assign archivo_url = '/leer-entrelineas/' -%}{%- endif %}
+  {%- assign mifilm_pg = site.pages | where: "url", "/mi-film/" | first -%}
+  {%- if archivo_pg -%}{%- assign archivo_url = '/archivo/' -%}{%- else -%}{%- assign archivo_url = '/#archivo' -%}{%- endif %}
   <header class="sitehead">
     <div class="wrap sitehead-inner">
       <a class="wordmark" href="{{ '/' | relative_url }}">
@@ -34,11 +35,19 @@
         {% if page.lang == 'en' %}
         <a href="{{ '/en/' | relative_url }}" {% if url == '/en/' %}class="activo"{% endif %}>About</a>
         <a href="{{ '/en/articles/' | relative_url }}" {% if url contains '/en/articles/' %}class="activo"{% endif %}>Articles</a>
-        <a href="{{ archivo_url | relative_url }}">Archive</a>
+        <a href="{{ '/leer-entrelineas/' | relative_url }}">Leer Entrelíneas</a>
+        <a href="{{ '/vertice/' | relative_url }}">Vértice</a>
         <a class="nav-lang" href="{{ page.traduccion | default: '/' | relative_url }}" hreflang="es" lang="es">Español</a>
         {% else %}
-        <a href="{{ '/' | relative_url }}" {% if url == '/' %}class="activo"{% endif %}>Noticias</a>
-        <a href="{{ archivo_url | relative_url }}" {% if url contains '/archivo/' or url contains '/leer-entrelineas/' or url contains '/vertice/' or url contains '/mi-film/' %}class="activo"{% endif %}>Archivo</a>
+        <div class="nav-drop">
+          <a class="nav-drop-btn{% if url contains '/archivo/' or url contains '/leer-entrelineas/' or url contains '/vertice/' or url contains '/mi-film/' or url contains '/autores/' %} activo{% endif %}" href="{{ archivo_url | relative_url }}" aria-haspopup="true">Archivo</a>
+          <div class="nav-drop-menu">
+            {% if mifilm_pg %}<a href="{{ '/mi-film/' | relative_url }}" {% if url contains '/mi-film/' %}class="activo"{% endif %}>Mi Film <small>1940</small></a>{% elsif archivo_pg %}<a href="{{ '/archivo/' | relative_url }}#mi-film">Mi Film <small>1940</small></a>{% else %}<span class="nav-soon">Mi Film <small>1940 · pronto</small></span>{% endif %}
+            <a href="{{ '/vertice/' | relative_url }}" {% if url contains '/vertice/' %}class="activo"{% endif %}>Vértice <small>1962</small></a>
+            <a href="{{ '/leer-entrelineas/' | relative_url }}" {% if url contains '/leer-entrelineas/' %}class="activo"{% endif %}>Leer Entrelíneas <small>1996</small></a>
+            <a href="{{ '/autores/' | relative_url }}" {% if url contains '/autores/' %}class="activo"{% endif %}>Índice de autores</a>
+          </div>
+        </div>
         <a href="{{ '/nuestra-historia/' | relative_url }}" {% if url contains '/nuestra-historia/' %}class="activo"{% endif %}>Nuestra historia</a>
         <a href="{{ '/la-fundacion/' | relative_url }}" {% if url contains '/la-fundacion/' %}class="activo"{% endif %}>La Fundación</a>
         <a class="nav-lang" href="{{ page.traduccion | default: '/en/' | relative_url }}" hreflang="en" lang="en">EN</a>
@@ -61,7 +70,7 @@
       <div>
         <p class="footer-title">Secciones</p>
         <ul>
-          <li><a href="{{ '/' | relative_url }}">Noticias</a></li>
+          <li><a href="{{ '/' | relative_url }}">Inicio</a></li>
           <li><a href="{{ '/nuestra-historia/' | relative_url }}">Nuestra historia</a></li>
           <li><a href="{{ '/la-fundacion/' | relative_url }}">La Fundación</a></li>
           <li><a href="{{ '/participa/' | relative_url }}">Participa</a></li>
@@ -72,6 +81,8 @@
         <p class="footer-title">Archivo</p>
         <ul>
           <li><a href="{{ '/leer-entrelineas/' | relative_url }}">Leer Entrelíneas (1996)</a></li>
+          {% if archivo_pg %}<li><a href="{{ '/archivo/' | relative_url }}">Todo el archivo</a></li>{% endif %}
+          {% if mifilm_pg %}<li><a href="{{ '/mi-film/' | relative_url }}">Mi Film (1940–1941)</a></li>{% elsif archivo_pg %}<li><a href="{{ '/archivo/' | relative_url }}#mi-film">Mi Film (1940–1941)</a></li>{% endif %}
           <li><a href="{{ '/vertice/' | relative_url }}">Vértice (1962–1968)</a></li>
           <li><a href="{{ '/autores/' | relative_url }}">Índice de autores</a></li>
         </ul>

@@ -8,9 +8,13 @@ intro: Venezuela Entrelíneas se construye entre muchos. Así puedes sumarte.
 
 Escríbenos a **[contacto@venezuelaentrelineas.com](mailto:contacto@venezuelaentrelineas.com)**. Leemos todos los mensajes.
 
-## Cuéntanos una buena noticia
+## ¿Guardas un archivo histórico? {#archivos}
 
-¿Conoces a alguien, una escuela, una comunidad o una organización que esté haciendo algo bueno por Venezuela? Escríbenos con la historia, quién la protagoniza y cómo contactarlos.
+Revistas, periódicos, boletines, fotos o documentos antiguos de Venezuela: si tú, tu familia o tu institución los conservan, escríbenos. Cuéntanos qué tienes, de qué años y en qué estado está. Veremos juntos cómo digitalizarlo y resguardarlo para que no se pierda y cualquiera pueda consultarlo.
+
+## Ayuda a transcribir
+
+Cada número que rescatamos hay que transcribirlo y revisarlo, página por página. Si tienes un rato libre y buena ortografía, puedes ayudarnos desde tu casa.
 
 ## Postula a alguien
 
@@ -18,7 +22,7 @@ En [Venezolanos Entrelíneas](/venezolanos/) hacemos homenaje a venezolanos que 
 
 ## Escribe con nosotros
 
-Buscamos colaboradores que quieran escribir sobre familia, educación, emprendimiento, ciudadanía y fe, con el mismo espíritu de siempre: sembrar valores, esperanza y paz.
+Buscamos colaboradores que quieran escribir material educativo sobre familia, educación, emprendimiento, ciudadanía y fe, con el mismo espíritu de siempre: sembrar valores, esperanza y paz.
 
 ## Comparte
 

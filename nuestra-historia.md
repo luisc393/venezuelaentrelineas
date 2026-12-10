@@ -26,4 +26,4 @@ Entre 2002 y 2004, la campaña del **Rosario** repartió más de 200.000 ejempla
 
 *"El secreto está en comenzar, sin pararse ante las dificultades y malas noticias, y continuar con constancia, sin desanimarnos."*
 
-Venezuela Entrelíneas vuelve ahora como un medio digital de noticias buenas, con el archivo de Leer Entrelíneas abierto para todos y con la puerta abierta para que muchas personas cuenten aquí las historias que inspiran.
+Hoy la fundación sigue en digital con la misma idea de siempre: hacer buen material educativo. Y suma una tarea nueva: rescatar y resguardar archivos históricos de Venezuela, empezando por Leer Entrelíneas y la revista Vértice, para que estén abiertos a todos y no se pierdan.
