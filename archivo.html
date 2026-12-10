@@ -1,0 +1,66 @@
+---
+layout: default
+title: Archivo
+permalink: /archivo/
+description: Archivo digital de Venezuela Entrelíneas. Las revistas Mi Film (1940), Vértice (1962–1968) y Leer Entrelíneas (desde 1996), digitalizadas y gratuitas para todos.
+---
+{%- assign le = site.entrelineas | sort: "fecha" | reverse | first -%}
+{%- assign ve = site.vertice | sort: "fecha" | first -%}
+{%- assign mifilm_pg = site.pages | where: "url", "/mi-film/" | first -%}
+{%- assign mifilm_ia = "https://archive.org/details/1940-11-07-mi-film-3" -%}
+
+<section class="archivo-band">
+  <div class="wrap">
+    <div class="sec-head sec-head-light">
+      <div>
+        <p class="kicker kicker-light">Archivo</p>
+        <h1 class="archivo-h1">Casi un siglo de prensa venezolana</h1>
+        <p class="archivo-dek">Venezuela Entrelíneas rescata y abre para todos las publicaciones que contaron el país. Cada colección está digitalizada número por número y es gratuita.</p>
+      </div>
+    </div>
+    <ol class="epoca">
+      <li id="mi-film">
+        <a class="epoca-card" href="{% if mifilm_pg %}{{ '/mi-film/' | relative_url }}{% else %}{{ mifilm_ia }}{% endif %}"{% unless mifilm_pg %} target="_blank" rel="noopener"{% endunless %}>
+          <span class="epoca-year">1940</span>
+          <span class="epoca-cover epoca-cover-tipo" aria-hidden="true"><span>Mi Film</span></span>
+          <span class="epoca-title">Mi Film</span>
+          <span class="epoca-desc">«La revista del cine nacional y extranjero». Semanario de Caracas dirigido por Rodolfo Wellisch. Ejemplares de la colección de María Cristina Capriles.</span>
+          <span class="epoca-link">{% if mifilm_pg %}Ver la colección →{% else %}Primeros 5 números, en Internet Archive →{% endif %}</span>
+        </a>
+      </li>
+      <li id="vertice">
+        <a class="epoca-card" href="{{ '/vertice/' | relative_url }}">
+          <span class="epoca-year">1962</span>
+          {% if ve %}<img class="epoca-cover" src="{{ ve.portada | relative_url }}" alt="Portada de {{ ve.title }}">{% endif %}
+          <span class="epoca-title">Vértice</span>
+          <span class="epoca-desc">La revista universitaria de ideas, artes y letras que una generación vendió por los pasillos, de 1962 a 1968.</span>
+          <span class="epoca-link">{{ site.vertice.size }} números →</span>
+        </a>
+      </li>
+      <li id="leer-entrelineas">
+        <a class="epoca-card" href="{{ '/leer-entrelineas/' | relative_url }}">
+          <span class="epoca-year">1996</span>
+          {% if le %}<img class="epoca-cover" src="{{ le.portada | relative_url }}" alt="Portada de {{ le.title }}">{% endif %}
+          <span class="epoca-title">Leer Entrelíneas</span>
+          <span class="epoca-desc">El periódico gratuito que llegó a 50.000 ejemplares al mes en nueve estados, de mano en mano.</span>
+          <span class="epoca-link">{{ site.entrelineas.size }} números →</span>
+        </a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<article class="wrap page">
+  <div class="prose">
+    <h2>Por qué guardamos este archivo</h2>
+    <p>Las revistas y periódicos de otras épocas cuentan cómo vivían, pensaban y soñaban los venezolanos. Muchos de esos ejemplares solo existen en papel, en manos de familias y coleccionistas. Los digitalizamos para que no se pierdan y para que cualquiera pueda leerlos.</p>
+    <ul>
+      <li><strong>Publicaciones propias:</strong> <a href="{{ '/leer-entrelineas/' | relative_url }}">Leer Entrelíneas</a>, el periódico que la fundación publica desde 1996.</li>
+      <li><strong>Colecciones resguardadas:</strong> <a href="{{ '/vertice/' | relative_url }}">Vértice</a> (1962–1968) y <a href="{{ mifilm_ia }}" target="_blank" rel="noopener">Mi Film</a> (1940), publicaciones de otros editores que conservamos y abrimos al público.</li>
+    </ul>
+    <h2>Cómo lo hacemos</h2>
+    <p>Publicamos cada número completo y tal como salió, con su ficha y, cuando es posible, sus artículos transcritos. No corregimos ni recortamos lo que se escribió en su época. Sí protegemos los datos personales de particulares. Siempre decimos de dónde viene cada colección y quién la conservó.</p>
+    <p>Si tienes revistas, periódicos o documentos que deberían estar aquí, o si eres titular de derechos de algún material, <a href="{{ '/participa/' | relative_url }}">escríbenos</a>.</p>
+    <p><a href="{{ '/autores/' | relative_url }}">Índice de autores del archivo →</a></p>
+  </div>
+</article>
