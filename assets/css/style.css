@@ -480,3 +480,7 @@ a.sum-tit:hover { color: var(--accent); }
   .epoca-year { font-size: 40px; }
   .epoca-title { font-size: 24px; }
 }
+
+/* Página /archivo/ */
+.archivo-h1 { color: #fff; font-size: clamp(32px, 4.4vw, 52px); font-weight: 800; letter-spacing: -.01em; margin: 0; }
+.archivo-dek { color: #dbe1ff; font-size: 18px; line-height: 1.55; max-width: 680px; margin: 12px 0 0; }
