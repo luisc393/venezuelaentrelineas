@@ -5,94 +5,149 @@ title: Noticias buenas de Venezuela
 {%- assign principal = site.posts | first -%}
 {%- assign le = site.entrelineas | sort: "fecha" | reverse | first -%}
 {%- assign ve = site.vertice | sort: "fecha" | first -%}
+{%- assign archivo_pg = site.pages | where: "url", "/archivo/" | first -%}
+{%- if archivo_pg -%}{%- assign archivo_url = '/archivo/' -%}{%- else -%}{%- assign archivo_url = '/leer-entrelineas/' -%}{%- endif -%}
+{%- assign mifilm_pg = site.pages | where: "url", "/mi-film/" | first -%}
 
-<section class="wrap front">
-  <div class="front-grid">
+<section class="hero">
+  <img class="hero-mapa" src="{{ '/assets/marca/venezuela-entrelineas_mapa-venezuela_azul-rey.svg' | relative_url }}" alt="" aria-hidden="true">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="hero-kicker">Noticias buenas de Venezuela · desde 1996</p>
+      <h1>Grandes líneas para una Venezuela mejor</h1>
+      <p class="hero-dek">Historias de venezolanos que trabajan por los demás y un archivo de casi un siglo de publicaciones, digitalizado y gratuito para todos.</p>
+      <div class="hero-actions">
+        <a class="btn btn-gold" href="#noticias">Leer las noticias</a>
+        <a class="btn btn-ghost" href="{{ archivo_url | relative_url }}">Explorar el archivo</a>
+      </div>
+    </div>
     {% if principal %}
-    <article class="lead-story">
-      <p class="kicker">{{ principal.categoria | default: "Noticias" }}</p>
-      <h1><a href="{{ principal.url | relative_url }}">{{ principal.title }}</a></h1>
-      <p class="dek">{{ principal.resumen | default: principal.excerpt | strip_html | truncatewords: 40 }}</p>
-      <p class="byline">{% if principal.autor %}Por <strong>{{ principal.autor }}</strong> · {% endif %}{% include fecha.html fecha=principal.date %}</p>
-    </article>
+    <a class="hero-card" href="{{ principal.url | relative_url }}">
+      {% if principal.imagen %}<img src="{{ principal.imagen | relative_url }}" alt="">{% endif %}
+      <span class="kicker">Lo último · {{ principal.categoria | default: "Noticias" }}</span>
+      <span class="hero-card-title">{{ principal.title }}</span>
+      <span class="hero-card-dek">{{ principal.resumen | default: principal.excerpt | strip_html | truncatewords: 30 }}</span>
+      <span class="meta">{% include fecha.html fecha=principal.date %} · Leer más →</span>
+    </a>
     {% endif %}
+  </div>
+</section>
 
-    <aside class="front-side">
-      <p class="side-label">Lo más reciente</p>
-      <ol class="headlines">
-        {% for post in site.posts limit: 5 %}
-        <li>
-          <a href="{{ post.url | relative_url }}">
-            {% if post.categoria %}<span class="kicker">{{ post.categoria }}</span>{% endif %}
-            <span class="hl">{{ post.title }}</span>
-          </a>
-        </li>
-        {% endfor %}
-        <li>
-          <a href="{{ '/vertice/' | relative_url }}">
-            <span class="kicker">Hemeroteca</span>
-            <span class="hl">Vuelve <em>Vértice</em>, la revista universitaria de los años sesenta</span>
-          </a>
-        </li>
-        <li>
-          <a href="{{ '/leer-entrelineas/' | relative_url }}">
-            <span class="kicker">Hemeroteca</span>
-            <span class="hl">El archivo de <em>Leer Entrelíneas</em>, número por número</span>
-          </a>
-        </li>
-      </ol>
-    </aside>
+<section class="cifras" aria-label="En cifras">
+  <div class="wrap cifras-grid">
+    <div><strong>30</strong><span>años sembrando buenas noticias</span></div>
+    <div><strong>{{ site.entrelineas.size | plus: site.vertice.size }}</strong><span>números de revistas y periódicos digitalizados</span></div>
+    <div>{%- assign n = site.articulos.size -%}{%- assign r = n | modulo: 100 -%}{%- assign n = n | minus: r -%}{%- assign miles = n | divided_by: 1000 -%}{%- assign resto = n | modulo: 1000 | prepend: "00" | slice: -3, 3 -%}
+    <strong>{% if miles > 0 %}{{ miles }}.{{ resto }}{% else %}{{ n }}{% endif %}+</strong><span>artículos para leer en línea</span></div>
+    <div><strong>50.000</strong><span>ejemplares al mes llegó a repartir Leer Entrelíneas</span></div>
+  </div>
+</section>
+
+<section class="wrap" id="noticias">
+  <div class="sec-head">
+    <div><p class="kicker">Noticias</p><h2>Lo bueno que está pasando</h2></div>
+    <a class="sec-link" href="{{ '/participa/' | relative_url }}">Cuéntanos una noticia →</a>
+  </div>
+  <div class="news-grid">
+    {% for post in site.posts limit: 6 %}
+    <a class="news-card" href="{{ post.url | relative_url }}">
+      {% if post.imagen %}<img src="{{ post.imagen | relative_url }}" alt="" loading="lazy">{% else %}<span class="news-ph" aria-hidden="true"><img src="{{ '/assets/img/marca/simbolo-negativo.svg' | relative_url }}" alt=""></span>{% endif %}
+      <span class="news-body">
+        {% if post.categoria %}<span class="kicker">{{ post.categoria }}</span>{% endif %}
+        <span class="news-title">{{ post.title }}</span>
+        <span class="news-dek">{{ post.resumen | default: post.excerpt | strip_html | truncatewords: 26 }}</span>
+        <span class="meta">{% include fecha.html fecha=post.date %}</span>
+      </span>
+    </a>
+    {% endfor %}
+    <a class="news-card news-invite" href="{{ '/participa/' | relative_url }}">
+      <span class="news-body">
+        <span class="kicker kicker-light">Participa</span>
+        <span class="news-title">¿Conoces una buena noticia de Venezuela?</span>
+        <span class="news-dek">Una escuela, una comunidad, una persona que hace el bien. Cuéntanos su historia y la contamos entre todos.</span>
+        <span class="btn btn-light">Quiero participar</span>
+      </span>
+    </a>
+  </div>
+</section>
+
+{%- assign le_all = site.articulos | where: "publicacion", "Leer Entrelíneas" -%}{%- assign ve_all = site.articulos | where: "publicacion", "Vértice" -%}
+{%- assign le_pool = le_all | where: "seccion", "Editorial" -%}{%- assign x = le_all | where: "seccion", "Educación" -%}{%- assign le_pool = le_pool | concat: x -%}{%- assign x = le_all | where: "seccion", "Entrevista" -%}{%- assign le_pool = le_pool | concat: x -%}{%- assign x = le_all | where: "seccion", "Reflexiones" -%}{%- assign le_pool = le_pool | concat: x -%}
+{%- assign ve_pool = ve_all | where: "seccion", "Reflexiones" -%}{%- assign x = ve_all | where: "seccion", "Poesía" -%}{%- assign ve_pool = ve_pool | concat: x -%}
+{%- assign le_pool = le_pool | sample: 3 -%}{%- assign ve_pool = ve_pool | sample: 3 -%}
+{%- assign pool = le_pool | concat: ve_pool -%}
+<section class="lecturas">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="kicker">Del archivo</p><h2>Lecturas para hoy</h2></div>
+      <a class="sec-link" href="{{ '/autores/' | relative_url }}">Ver todos los autores →</a>
+    </div>
+    <div class="lect-grid">
+      {% for a in pool %}
+      {%- if a.publicacion == "Vértice" -%}{%- assign num = site.vertice | where: "url", a.numero_url | first -%}{%- else -%}{%- assign num = site.entrelineas | where: "url", a.numero_url | first -%}{%- endif %}
+      <a class="lect-card" href="{{ a.url | relative_url }}">
+        {% if num.portada %}<img src="{{ num.portada | relative_url }}" alt="" loading="lazy">{% endif %}
+        <span class="lect-body">
+          <span class="kicker">{{ a.publicacion }} · {{ a.seccion }}</span>
+          <span class="lect-title">{{ a.title }}</span>
+          {% if a.autores.size > 0 %}<span class="lect-autor">{{ a.autores | join: ", " }}</span>{% endif %}
+          <span class="meta">{{ a.numero_texto }}</span>
+        </span>
+      </a>
+      {% endfor %}
+    </div>
   </div>
 </section>
 
 <section class="archivo-band">
   <div class="wrap">
-    <div class="rule-head rule-head-light"><h2>La hemeroteca</h2><span>Publicaciones que hicieron historia, digitalizadas para todos</span></div>
-    <div class="archivo-grid">
-      <a class="archivo-card" href="{{ '/leer-entrelineas/' | relative_url }}">
-        {% if le %}<img src="{{ le.portada | relative_url }}" alt="Portada de {{ le.title }}">{% endif %}
-        <span class="archivo-text">
-          <span class="kicker kicker-light">Desde 1996</span>
-          <span class="archivo-title">Leer Entrelíneas</span>
-          <span class="archivo-desc">El periódico gratuito que llegó a repartir 50.000 ejemplares al mes en nueve estados, de mano en mano.</span>
-          <span class="archivo-link">Ver el archivo →</span>
-        </span>
-      </a>
-      <a class="archivo-card" href="{{ '/vertice/' | relative_url }}">
-        {% if ve %}<img src="{{ ve.portada | relative_url }}" alt="Portada de {{ ve.title }}">{% endif %}
-        <span class="archivo-text">
-          <span class="kicker kicker-light">1962–1968</span>
-          <span class="archivo-title">Vértice</span>
-          <span class="archivo-desc">La revista universitaria de ideas, artes y letras que una generación de estudiantes vendió por los pasillos.</span>
-          <span class="archivo-link">Ver la colección →</span>
-        </span>
-      </a>
+    <div class="sec-head sec-head-light">
+      <div><p class="kicker kicker-light">Archivo</p><h2>Casi un siglo de prensa venezolana</h2></div>
+      <a class="sec-link" href="{{ archivo_url | relative_url }}">Entrar al archivo →</a>
     </div>
+    <ol class="epoca">
+      <li>
+        <a class="epoca-card" href="{% if mifilm_pg %}{{ '/mi-film/' | relative_url }}{% else %}{{ archivo_url | relative_url }}{% endif %}">
+          <span class="epoca-year">1940</span>
+          <span class="epoca-cover epoca-cover-tipo" aria-hidden="true"><span>Mi Film</span></span>
+          <span class="epoca-title">Mi Film</span>
+          <span class="epoca-desc">«La revista del cine nacional y extranjero». Fondo María Cristina Capriles.</span>
+          <span class="epoca-link">{% if mifilm_pg %}Ver la colección →{% else %}Muy pronto{% endif %}</span>
+        </a>
+      </li>
+      <li>
+        <a class="epoca-card" href="{{ '/vertice/' | relative_url }}">
+          <span class="epoca-year">1962</span>
+          {% if ve %}<img class="epoca-cover" src="{{ ve.portada | relative_url }}" alt="Portada de {{ ve.title }}">{% endif %}
+          <span class="epoca-title">Vértice</span>
+          <span class="epoca-desc">La revista universitaria de ideas, artes y letras que una generación vendió por los pasillos.</span>
+          <span class="epoca-link">{{ site.vertice.size }} números →</span>
+        </a>
+      </li>
+      <li>
+        <a class="epoca-card" href="{{ '/leer-entrelineas/' | relative_url }}">
+          <span class="epoca-year">1996</span>
+          {% if le %}<img class="epoca-cover" src="{{ le.portada | relative_url }}" alt="Portada de {{ le.title }}">{% endif %}
+          <span class="epoca-title">Leer Entrelíneas</span>
+          <span class="epoca-desc">El periódico gratuito que llegó a 50.000 ejemplares al mes en nueve estados, de mano en mano.</span>
+          <span class="epoca-link">{{ site.entrelineas.size }} números →</span>
+        </a>
+      </li>
+    </ol>
   </div>
 </section>
 
-<section class="wrap">
-  <div class="rule-head"><h2>Noticias</h2><span>Historias de venezolanos que trabajan por los demás</span></div>
-  <div class="cards">
-    {% for post in site.posts %}
-    <a class="card" href="{{ post.url | relative_url }}">
-      {% if post.imagen %}<img src="{{ post.imagen | relative_url }}" alt="" loading="lazy">{% endif %}
-      {% if post.categoria %}<span class="kicker">{{ post.categoria }}</span>{% endif %}
-      <h3>{{ post.title }}</h3>
-      <p>{{ post.resumen | default: post.excerpt | strip_html | truncatewords: 30 }}</p>
-      <span class="meta">{% include fecha.html fecha=post.date %}</span>
-    </a>
-    {% endfor %}
-  </div>
-</section>
-
-<section class="wrap cta">
-  <div class="cta-box">
+<section class="wrap fundacion-band">
+  <div class="fund-box">
+    <img src="{{ '/assets/img/marca/simbolo.svg' | relative_url }}" alt="" width="96" height="96">
     <div>
-      <p class="kicker">Participa</p>
-      <h2>¿Conoces una buena noticia de Venezuela?</h2>
-      <p>Este medio se construye entre muchos. Cuéntanos la historia de una persona, una escuela o una comunidad que esté haciendo el bien.</p>
+      <p class="kicker">Quiénes somos</p>
+      <h2>Un proyecto de la Fundación Venezuela Entrelíneas</h2>
+      <p>Desde 1996 sembramos valores, esperanza y paz con publicaciones gratuitas y material educativo. Hoy seguimos haciéndolo en digital, y queremos hacerlo contigo.</p>
+      <div class="hero-actions">
+        <a class="btn" href="{{ '/nuestra-historia/' | relative_url }}">Nuestra historia</a>
+        <a class="btn btn-outline" href="{{ '/la-fundacion/' | relative_url }}">La Fundación</a>
+      </div>
     </div>
-    <a class="btn" href="{{ '/participa/' | relative_url }}">Quiero participar</a>
   </div>
 </section>
