@@ -168,6 +168,7 @@ h1, h2, h3 { font-family: var(--display); line-height: 1.1; margin: 0; }
 /* Secciones de publicación */
 .pub-hero { color: #fff; padding: 48px 0; background: var(--night); position: relative; overflow: hidden; }
 .pub-entrelineas { background: radial-gradient(1200px 500px at 85% 20%, rgba(0,145,217,.35) 0%, transparent 60%), linear-gradient(135deg, #2f3d93 0%, #1b245c 75%); }
+.pub-mifilm { background: radial-gradient(1000px 500px at 85% 20%, rgba(200,16,46,.28) 0%, transparent 60%), linear-gradient(135deg, #5a1a14 0%, #1b245c 85%); }
 .pub-vertice { background: radial-gradient(1000px 500px at 85% 20%, rgba(0,145,217,.3) 0%, transparent 60%), linear-gradient(135deg, #1b245c 0%, #2f3d93 80%); }
 .pub-hero-grid { display: grid; gap: 36px; align-items: center; }
 @media (min-width: 860px) { .pub-hero-grid { grid-template-columns: 1.4fr 1fr; gap: 56px; } }
