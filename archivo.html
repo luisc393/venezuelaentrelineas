@@ -7,7 +7,7 @@ description: Archivo digital de Venezuela Entrelíneas. Las revistas Mi Film (19
 {%- assign le = site.entrelineas | sort: "fecha" | reverse | first -%}
 {%- assign ve = site.vertice | sort: "fecha" | first -%}
 {%- assign mifilm_pg = site.pages | where: "url", "/mi-film/" | first -%}
-{%- assign mifilm_ia = "https://archive.org/details/1940-11-07-mi-film-3" -%}
+{%- assign mf = site.mifilm | sort: "fecha" | first -%}
 
 <section class="archivo-band">
   <div class="wrap">
@@ -20,12 +20,12 @@ description: Archivo digital de Venezuela Entrelíneas. Las revistas Mi Film (19
     </div>
     <ol class="epoca">
       <li id="mi-film">
-        <a class="epoca-card" href="{% if mifilm_pg %}{{ '/mi-film/' | relative_url }}{% else %}{{ mifilm_ia }}{% endif %}"{% unless mifilm_pg %} target="_blank" rel="noopener"{% endunless %}>
+        <a class="epoca-card" href="{{ '/mi-film/' | relative_url }}">
           <span class="epoca-year">1940</span>
-          <span class="epoca-cover epoca-cover-tipo" aria-hidden="true"><span>Mi Film</span></span>
+          {% if mf %}<img class="epoca-cover" src="{{ mf.portada | relative_url }}" alt="Portada de {{ mf.title }}">{% endif %}
           <span class="epoca-title">Mi Film</span>
-          <span class="epoca-desc">«La revista del cine nacional y extranjero». Semanario de Caracas dirigido por Rodolfo Wellisch. Ejemplares de la colección de María Cristina Capriles.</span>
-          <span class="epoca-link">{% if mifilm_pg %}Ver la colección →{% else %}Primeros 5 números, en Internet Archive →{% endif %}</span>
+          <span class="epoca-desc">«La revista del cine nacional y extranjero». Revista de cine publicada en Caracas y dirigida por Rodolfo Wellisch. Ejemplares de la colección de María Cristina Capriles.</span>
+          <span class="epoca-link">{{ site.mifilm.size }} números →</span>
         </a>
       </li>
       <li id="vertice">
@@ -56,7 +56,7 @@ description: Archivo digital de Venezuela Entrelíneas. Las revistas Mi Film (19
     <p>Las revistas y periódicos de otras épocas cuentan cómo vivían, pensaban y soñaban los venezolanos. Muchos de esos ejemplares solo existen en papel, en manos de familias y coleccionistas. Los digitalizamos para que no se pierdan y para que cualquiera pueda leerlos.</p>
     <ul>
       <li><strong>Publicaciones propias:</strong> <a href="{{ '/leer-entrelineas/' | relative_url }}">Leer Entrelíneas</a>, el periódico que la fundación publica desde 1996.</li>
-      <li><strong>Colecciones resguardadas:</strong> <a href="{{ '/vertice/' | relative_url }}">Vértice</a> (1962–1968) y <a href="{{ mifilm_ia }}" target="_blank" rel="noopener">Mi Film</a> (1940), publicaciones de otros editores que conservamos y abrimos al público.</li>
+      <li><strong>Colecciones resguardadas:</strong> <a href="{{ '/vertice/' | relative_url }}">Vértice</a> (1962–1968) y <a href="{{ '/mi-film/' | relative_url }}">Mi Film</a> (1940–1941), publicaciones de otros editores que conservamos y abrimos al público.</li>
     </ul>
     <h2>Cómo lo hacemos</h2>
     <p>Publicamos cada número completo y tal como salió, con su ficha y, cuando es posible, sus artículos transcritos. No corregimos ni recortamos lo que se escribió en su época. Sí protegemos los datos personales de particulares. Siempre decimos de dónde viene cada colección y quién la conservó.</p>
