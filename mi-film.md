@@ -31,7 +31,7 @@ Lo más valioso de *Mi Film* para la memoria del país es su empeño en que Vene
 
 En enero de 1941, Anzola dedicó desde sus páginas un homenaje a **Jacobo Capriles M.**, a quien llamó «el más perseverante y abnegado de los luchadores del cine nacional».
 
-A fines de 1941 la revista celebró el estreno de *Juan de la Calle*, de los Estudios Ávila, y destacó que su sonido fue obra de A. Robles, **Luis Capriles** y **Jacobo Capriles M.** Desde diciembre de ese año la dirigió **Ángel C. Mejías**. En marzo de 1942 su editorial «Crisis» contaba que los Estudios Ávila y la Cóndor Films estaban parados, y aun así insistía en que en Venezuela sí había técnicos y artistas para hacer cine.
+A fines de 1941 la revista celebró el estreno de *Juan de la Calle*, de los Estudios Ávila, y destacó que su sonido fue obra de A. Robles, **Luis Capriles** y **Jacobo Capriles M.** Desde diciembre de ese año la dirigió **Ángel C. Mejías**. En marzo de 1942 su editorial «Crisis» contaba que los Estudios Ávila y la Cóndor Films estaban parados, y aun así insistía en que en Venezuela sí había técnicos y artistas para hacer cine. En agosto de 1942 anunció la llegada de **Bolívar Films** a los estudios de la Cóndor, con el equipo de *Juan de la Calle*, y dijo de Jacobo Capriles: «¿Quién desconoce la capacidad y constancia de Jacobo Capriles?».
 
 ## De dónde vienen estos ejemplares
 
