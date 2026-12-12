@@ -55,6 +55,7 @@ defaults:
       layout: numero
       publicacion: Mi Film
       seccion_url: /mi-film/
+      transcripcion_parcial: true
 
   - scope:
       type: articulos

@@ -23,7 +23,7 @@ layout: default
   {%- assign arts = site.articulos | where: "numero_url", page.url | sort: "orden" -%}
   {% if arts.size > 0 %}
   <section class="sumario">
-    <div class="rule-head">{% if page.solo_portada %}<h2>El artículo de portada</h2>{% else %}<h2>Lee el número, artículo por artículo</h2><span>{{ arts.size }} textos</span>{% endif %}</div>
+    <div class="rule-head">{% if page.solo_portada %}<h2>El artículo de portada</h2>{% elsif page.transcripcion_parcial %}<h2>Artículos transcritos</h2><span>{{ arts.size }} {% if arts.size == 1 %}texto{% else %}textos{% endif %} · el resto, en el PDF</span>{% else %}<h2>Lee el número, artículo por artículo</h2><span>{{ arts.size }} textos</span>{% endif %}</div>
     <ol>
       {% for a in arts %}
       <li>
@@ -35,7 +35,7 @@ layout: default
     </ol>
   </section>
   {% endif %}
-  {% if page.sumario and arts.size == 0 or page.sumario and page.solo_portada %}
+  {% if page.sumario and arts.size == 0 or page.sumario and page.solo_portada or page.sumario and page.transcripcion_parcial %}
   <section class="sumario">
     <div class="rule-head"><h2>{% if page.solo_portada %}Lo que trae este número según su portada{% else %}En este número{% endif %}</h2></div>
     <ol>
