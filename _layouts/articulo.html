@@ -3,6 +3,7 @@ layout: default
 ---
 {%- assign numero = site.vertice | where: "url", page.numero_url | first -%}
 {%- if numero == nil -%}{%- assign numero = site.entrelineas | where: "url", page.numero_url | first -%}{%- endif -%}
+{%- if numero == nil -%}{%- assign numero = site.mifilm | where: "url", page.numero_url | first -%}{%- endif -%}
 {%- assign hermanos = site.articulos | where: "numero_url", page.numero_url | sort: "orden" -%}
 <article class="wrap post articulo">
   <p class="crumbs"><a href="{{ numero.seccion_url | relative_url }}">{{ page.publicacion }}</a> <span>›</span> <a href="{{ page.numero_url | relative_url }}">{{ page.numero_texto }}</a></p>
