@@ -5,7 +5,7 @@ numero: 4
 numero_url: /mi-film/04/
 numero_texto: "N.º 4 · 14 de noviembre de 1940"
 pagina: 4
-orden: 1
+orden: 3
 seccion: "Hablando con Salvador Guerra (Fifí)"
 autores: ["Llanero"]
 permalink: /mi-film/04/el-pasado-presente-y-futuro-del-cine-nacional/
