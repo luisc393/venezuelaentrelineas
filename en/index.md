@@ -5,12 +5,12 @@ title: Rescuing Venezuela’s written memory
 permalink: /en/
 kicker: About us
 intro: "The Fundación Venezuela Entrelíneas rescues and preserves Venezuela’s historical magazines and newspapers, opens them to everyone for free, and keeps producing educational material, as it has since 1996."
-description: "About Venezuela Entrelíneas: a foundation that rescues and preserves Venezuela’s historical archives, with an open digital archive of Leer Entrelíneas (since 1996) and Vértice (1962–1968). Content is in Spanish."
+description: "About Venezuela Entrelíneas: a foundation that rescues and preserves Venezuela’s historical archives, with an open digital archive of Leer Entrelíneas (since 1996), Vértice (1962–1968) and the film magazine Mi Film (1940–1942). Content is in Spanish."
 ---
 
 Venezuela Entrelíneas means, roughly, *“Venezuela between the lines”*. Our motto, carried over from the foundation that started it all, is *“Grandes líneas para una Venezuela mejor”*: great lines for a better Venezuela. The foundation has two goals. The first is to rescue, digitize and open to everyone a printed heritage that would otherwise be lost. The second is to keep producing free educational material, as it has done since 1996.
 
-**Please note:** the site is written in Spanish. This page explains what you will find here; the articles and magazines themselves are published in their original language. To give English readers a taste of the archive, we have translated [a selection of articles](/en/articles/) from both publications, and we will keep adding more.
+**Please note:** the site is written in Spanish. This page explains what you will find here; the articles and magazines themselves are published in their original language. To give English readers a taste of the archive, we have translated [a selection of articles](/en/articles/) from these publications, and we will keep adding more.
 
 ## Where it comes from
 
@@ -34,14 +34,20 @@ Its pages debated university reform and autonomy, scientific research, the place
 
 **The complete collection is now online: all {{ site.vertice | size }} issues**, each with its cover, a summary in Spanish, the scanned PDF and every article transcribed so it can be read and searched. [Browse Vértice →](/vertice/)
 
+### Mi Film (1940–1942)
+
+*La revista del cine nacional y extranjero*: a film magazine published in Caracas from October 1940, with Hollywood stars on its covers and, inside, a stubborn campaign for Venezuela to have its own cinema. It followed Estudios Ávila and Rómulo Gallegos's *Juan de la Calle* (1941), interviewed pioneers such as Salvador Guerra "Fifí" and Edgar J. Anzola, and published the history of early Venezuelan film written by Jacobo Capriles M. The issues come from the personal collection of María Cristina Capriles, a Venezuelan filmmaker and teacher who founded the country's first film school, ESCINETV, in 1983.
+
+Each issue is published complete, with its scanned PDF, and the most valuable texts on Venezuelan cinema are transcribed. [Browse Mi Film →](/mi-film/) · [Read a selection in English →](/en/articles/#mi-film)
+
 ## How to use the archive
 
 - **By issue:** each publication page lists every issue in order. Open one to see its table of contents and download the original PDF.
 - **By article:** every text has its own page, with the author, section and page number of the original.
-- **By author:** the [index of authors](/autores/) gathers everything each writer published across both collections.
+- **By author:** the [index of authors](/autores/) gathers everything each writer published across the collections.
 
-So far the archive holds **{{ site.articulos | size }} articles**. For researchers, students and the Venezuelan diaspora, it is a window into how Venezuelans thought, argued and hoped across six decades.
+So far the archive holds **{{ site.articulos | size }} articles**. For researchers, students and the Venezuelan diaspora, it is a window into how Venezuelans thought, argued and hoped across eight decades.
 
 ## Get involved
 
-Do you or your family keep old Venezuelan magazines, newspapers or documents? Do you keep printed copies of *Leer Entrelíneas* or *Vértice*, or remember how one reached your hands? We would love to hear from you, in English or Spanish. See how to [take part](/participa/) or write to us at [contacto@venezuelaentrelineas.com](mailto:contacto@venezuelaentrelineas.com).
+Do you or your family keep old Venezuelan magazines, newspapers or documents? Do you keep printed copies of *Leer Entrelíneas*, *Vértice* or *Mi Film*, or remember how one reached your hands? We would love to hear from you, in English or Spanish. See how to [take part](/participa/) or write to us at [contacto@venezuelaentrelineas.com](mailto:contacto@venezuelaentrelineas.com).
