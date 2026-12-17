@@ -11,6 +11,8 @@ autores: ["Jesús Grovas"]
 permalink: /mi-film/46/que-es-el-film-simon-bolivar/
 ---
 
+*Mi Film ya había publicado este mismo texto en el [N.º 23](/mi-film/23/) (7 de agosto de 1941, pág. 12 del PDF), con el título «La película "Simón Bolívar" será digna de la figura del héroe. Así lo afirma su productor».*
+
 La interesante revista cinematográfica "MI FILM", publicada en la ciudad de Caracas, inserta en una de sus páginas un artículo titulado "El Film Simón Bolívar", en el que se refleja el gran interés de los editores y del pueblo venezolano por esta película que con grandes esfuerzos y especial entusiasmo estoy produciendo.
 
 Este artículo ha hecho nacer en mí la idea, y aun la necesidad, de formular mi declaración personal, como productor, sobre este film que toca directamente una fibra tan sensible en el alma de los pueblos latino-americanos, como es el tema de la vida del más venerado de nuestros héroes.
